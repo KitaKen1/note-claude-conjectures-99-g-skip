@@ -68,6 +68,8 @@ Draft for [Genome Gazing #99](https://conjectures.claude.com/genome-gazing/99), 
 > However, in AUGGAC (and similarly GUGG), there are two possibilities—omitting the last base of AUG or the first base of the next codon—and both produce the exact same read (AUGAC). Frame enrichment in Figure 1c identifies the reading frame of the motif, but does not distinguish these two placements either.
 >
 > A possible revision would be to describe this as “one fewer G in the run of Gs spanning the codon boundary” and label any chosen position as a convention.
+>
+> I’ve included a diagram and references at https://github.com/KitaKen1/note-claude-conjectures-99-g-skip
 
 ## Appendix B. Precedent in RNA and indel analysis
 
@@ -94,6 +96,5 @@ Anthropic flags `ERR11217402`; the same discrepancy also affects `ERR11217401`. 
 
 ## History of this repository
 
-- **18 December 2026** — Prepared the local draft against version 1.
-- **19 December 2026** — Published this note on GitHub.
-- **Pending** — Wayback Machine archive and feedback to Anthropic.
+- **19 December 2026** — Published this note on GitHub ([Wayback Machine](https://web.archive.org/web/20261218151857/https://github.com/KitaKen1/note-claude-conjectures-99-g-skip)).
+- **19 December 2026** — Prepared [feedback](#appendix-a-feedback-to-anthropic) for Anthropic’s [Genome Gazing #99](https://conjectures.claude.com/genome-gazing/99). Submission pending.
