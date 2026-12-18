@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 396" width="800" height="396" role="img" aria-labelledby="title desc">
+  <title id="title">Anthropic vs. This GitHub repository — both yield the same read AUGAC</title>
+  <desc id="desc">Top left shows Anthropic (Fig. 1a) skipping the 1st G of AUG|GAC, with a right arrow to the resulting read AUGAC. Bottom left shows this GitHub repository allowing the 1st G OR 2nd G to be skipped, with a right arrow to the resulting read AUGAC. VS sits between the left cards and a bold = Same! badge links the two identical AUGAC reads on the right.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace; }
+    </style>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#006c66"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#b8571c"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card (clean on both GitHub Light and Dark themes) -->
+  <rect x="2" y="2" width="796" height="392" rx="16" fill="#fffefa" stroke="#cddad4" stroke-width="1.5"/>
+
+  <!-- TOP ROW: Anthropic (Left) to AUGAC (Right) -->
+  <rect x="24" y="22" width="472" height="128" rx="14" fill="#f3faf7" stroke="#6eb2a5" stroke-width="2"/>
+
+  <!-- Big Title (Top-Left) -->
+  <text x="44" y="76" class="sans" font-size="26" font-weight="800" fill="#006c66">Anthropic</text>
+  <text x="44" y="99" class="sans" font-size="12" font-weight="700" fill="#1c5651">Fig. 1a</text>
+  <text x="44" y="116" class="sans" font-size="11.5" font-weight="600" fill="#1c5651">— assigns 1st G</text>
+
+  <!-- 6 bases (Top-Left: 1st G skipped) -->
+  <text x="274" y="61" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#006c66">AUG</text>
+  <text x="412" y="61" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5b737c">GAC</text>
+  <line x1="343" y1="54" x2="343" y2="118" stroke="#86a59e" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <g transform="translate(212,68)">
+    <rect x="0"   y="0" width="38" height="42" rx="7" fill="#e2eee9"/>
+    <text x="19"  y="28" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#122f39">A</text>
+
+    <rect x="43"  y="0" width="38" height="42" rx="7" fill="#e2eee9"/>
+    <text x="62"  y="28" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#122f39">U</text>
+
+    <rect x="86"  y="0" width="38" height="42" rx="7" fill="#fff0e8" stroke="#c1431b" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="105" y="28" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#c1431b" text-decoration="line-through" opacity="0.82">G</text>
+
+    <rect x="138" y="0" width="38" height="42" rx="7" fill="#fae2be" stroke="#d4893e" stroke-width="1.5"/>
+    <text x="157" y="28" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#7d3a08">G</text>
+
+    <rect x="181" y="0" width="38" height="42" rx="7" fill="#e2eee9"/>
+    <text x="200" y="28" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#122f39">A</text>
+
+    <rect x="224" y="0" width="38" height="42" rx="7" fill="#e2eee9"/>
+    <text x="243" y="28" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#122f39">C</text>
+  </g>
+
+  <!-- Right Arrow (Top) -->
+  <line x1="500" y1="86" x2="548" y2="86" stroke="#006c66" stroke-width="2.8" marker-end="url(#arrowTeal)"/>
+
+  <!-- Top-Right Resulting Read -->
+  <rect x="556" y="54" width="220" height="64" rx="13" fill="#103844"/>
+  <text x="666" y="72" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#9bdad1" letter-spacing="0.8">RESULTING READ</text>
+  <text x="666" y="104" text-anchor="middle" class="mono" font-size="25" font-weight="700" fill="#ffffff" letter-spacing="4">AUGAC</text>
+
+  <!-- MIDDLE BAND: BIG VS (Left) and BIG Same! (Right) -->
+  <circle cx="260" cy="180" r="24" fill="#103844"/>
+  <text x="260" y="188" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#ffca84" letter-spacing="1">VS</text>
+
+  <line x1="666" y1="122" x2="666" y2="256" stroke="#006c66" stroke-width="3.2"/>
+  <rect x="586" y="160" width="160" height="54" rx="27" fill="#006c66"/>
+  <text x="666" y="195" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#ffffff">= Same!</text>
+
+  <!-- BOTTOM ROW: This GitHub repository (Left) to AUGAC (Right) -->
+  <rect x="24" y="210" width="472" height="164" rx="14" fill="#fffaf2" stroke="#d9944c" stroke-width="2"/>
+
+  <!-- Big Title (Bottom-Left) -->
+  <text x="44" y="264" class="sans" font-size="21" font-weight="800" fill="#b8571c">This GitHub</text>
+  <text x="44" y="289" class="sans" font-size="21" font-weight="800" fill="#b8571c">repository</text>
+  <text x="44" y="313" class="sans" font-size="12" font-weight="700" fill="#8c3c0e">1st G  OR  2nd G</text>
+  <text x="44" y="330" class="sans" font-size="11.5" font-weight="600" fill="#8c3c0e">— either works</text>
+
+  <!-- Codon labels (Bottom-Left) -->
+  <text x="274" y="232" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#5b737c">AUG</text>
+  <text x="412" y="232" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#5b737c">GAC</text>
+
+  <!-- Row 1: 1st G skipped (aligned vertically with Anthropic row) -->
+  <line x1="343" y1="236" x2="343" y2="276" stroke="#c79763" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <g transform="translate(212,238)">
+    <rect x="0"   y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="19"  y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">A</text>
+
+    <rect x="43"  y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="62"  y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">U</text>
+
+    <rect x="86"  y="0" width="38" height="36" rx="7" fill="#fff0e8" stroke="#c1431b" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="105" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#c1431b" text-decoration="line-through" opacity="0.82">G</text>
+
+    <rect x="138" y="0" width="38" height="36" rx="7" fill="#fae2be" stroke="#d4893e" stroke-width="1.4"/>
+    <text x="157" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#7d3a08">G</text>
+
+    <rect x="181" y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="200" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">A</text>
+
+    <rect x="224" y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="243" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">C</text>
+  </g>
+
+  <!-- Bold OR badge -->
+  <rect x="319" y="281" width="48" height="20" rx="10" fill="#b8571c"/>
+  <text x="343" y="295" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#ffffff" letter-spacing="0.8">OR</text>
+
+  <!-- Row 2: 2nd G skipped -->
+  <line x1="343" y1="306" x2="343" y2="346" stroke="#c79763" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <g transform="translate(212,308)">
+    <rect x="0"   y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="19"  y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">A</text>
+
+    <rect x="43"  y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="62"  y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">U</text>
+
+    <rect x="86"  y="0" width="38" height="36" rx="7" fill="#fae2be" stroke="#d4893e" stroke-width="1.4"/>
+    <text x="105" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#7d3a08">G</text>
+
+    <rect x="138" y="0" width="38" height="36" rx="7" fill="#fff0e8" stroke="#c1431b" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="157" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#c1431b" text-decoration="line-through" opacity="0.82">G</text>
+
+    <rect x="181" y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="200" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">A</text>
+
+    <rect x="224" y="0" width="38" height="36" rx="7" fill="#e2eee9"/>
+    <text x="243" y="25" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#122f39">C</text>
+  </g>
+
+  <!-- Right Arrow (Bottom) -->
+  <line x1="500" y1="292" x2="548" y2="292" stroke="#b8571c" stroke-width="2.8" marker-end="url(#arrowAmber)"/>
+
+  <!-- Bottom-Right Resulting Read -->
+  <rect x="556" y="260" width="220" height="64" rx="13" fill="#103844"/>
+  <text x="666" y="278" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#ffca84" letter-spacing="0.8">RESULTING READ</text>
+  <text x="666" y="310" text-anchor="middle" class="mono" font-size="25" font-weight="700" fill="#ffffff" letter-spacing="4">AUGAC</text>
+</svg>
