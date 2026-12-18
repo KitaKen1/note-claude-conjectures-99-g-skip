@@ -61,8 +61,12 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## Appendix A. Feedback to Anthropic
 
-Draft for [Genome Gazing #99](https://conjectures.claude.com/genome-gazing/99), version 1:
+*Draft for version 1 (17 December 2026)*
 
+> Feedback on Claude Conjectures — Genome Gazing #99 (Figure 1a)
+>
+> https://conjectures.claude.com/genome-gazing/99
+>
 > Figure 1a describes the missing base as the final G of AUG or GUG when another G follows.
 >
 > However, in AUGGAC (and similarly GUGG), there are two possibilities—omitting the last base of AUG or the first base of the next codon—and both produce the exact same read (AUGAC). Frame enrichment in Figure 1c identifies the reading frame of the motif, but does not distinguish these two placements either.
