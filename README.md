@@ -69,7 +69,9 @@ Draft for [Genome Gazing #99](https://conjectures.claude.com/genome-gazing/99), 
 >
 > A possible revision would be to describe this as “one fewer G in the run of Gs spanning the codon boundary” and label any chosen position as a convention.
 >
-> I’ve included a diagram and references at https://github.com/KitaKen1/note-claude-conjectures-99-g-skip
+> I’ve posted a more detailed explanation in the repository below.
+>
+> GitHub: https://github.com/KitaKen1/note-claude-conjectures-99-g-skip
 
 ## Appendix B. Precedent in RNA and indel analysis
 
