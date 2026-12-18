@@ -61,7 +61,7 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## Appendix A. Feedback to Anthropic
 
-*Draft for version 1 (17 December 2026)*
+*Submitted to Anthropic on 19 December 2026 regarding version 1 (17 December 2026).*
 
 > Feedback on Claude Conjectures — Genome Gazing #99
 >
@@ -102,5 +102,5 @@ Anthropic flags `ERR11217402`; the same discrepancy also affects `ERR11217401`. 
 
 ## History of this repository
 
-- **19 December 2026** — Published this note on GitHub ([Wayback Machine](https://web.archive.org/web/20261218151857/https://github.com/KitaKen1/note-claude-conjectures-99-g-skip)).
-- **19 December 2026** — Prepared [feedback](#appendix-a-feedback-to-anthropic) for Anthropic’s [Genome Gazing #99](https://conjectures.claude.com/genome-gazing/99). Submission pending.
+- **19 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261218151857/https://github.com/KitaKen1/note-claude-conjectures-99-g-skip)).
+- **19 December 2026** — Submitted [feedback](#appendix-a-feedback-to-anthropic) to Anthropic on [Genome Gazing #99](https://conjectures.claude.com/genome-gazing/99) ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261218152816/https://conjectures.claude.com/genome-gazing/99)).
