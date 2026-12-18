@@ -63,7 +63,7 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 *Draft for version 1 (17 December 2026)*
 
-> Feedback on Claude Conjectures — Genome Gazing #99 (Figure 1a)
+> Feedback on Claude Conjectures — Genome Gazing #99
 >
 > https://conjectures.claude.com/genome-gazing/99
 >
